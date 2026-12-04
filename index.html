@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Menu of Guntur Restro, Boddavara on the Vizag–Araku road: biryanis, tandoori, sea food and starters.">
+<meta name="theme-color" content="#c41d1d">
+<style>[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Guntur Restro Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@500;700;800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm roadside Andhra eatery
+   IDEA a banana-leaf meal served under Guntur chilli red: the menu is the leaf
+   PICTURE illustrated banana-leaf thali with chillies, full-width band ~30% of first screen
+   COLOUR chilli red #c41d1d ground band, leaf green #1f7a3a, turmeric #f2b705 accent, white page
+   TYPE Anek Telugu 800 display + Hind text
+   LAYOUT title over red band with leaf picture; sticky search + category chips; one-column item list on phone, two columns from 760px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141010);--ink:light-dark(#1c1412,#f6efe9);--mute:light-dark(#6b5d57,#b8aaa2);--line:light-dark(#efe6e1,#2c2321);--red:light-dark(#c41d1d,#d9322b);--redk:light-dark(#8f1010,#7a0f0f);--leaf:light-dark(#1f7a3a,#3fae5f);--tur:#f2b705;--card:light-dark(#fff,#1d1715);--chip:light-dark(#fbf1ee,#2a201e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Hind,system-ui,sans-serif;overflow-x:clip;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{padding-block:18px 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+h1{font:800 clamp(34px,8vw,60px)/1.02 "Anek Telugu",sans-serif;letter-spacing:-.02em;margin:0}
+.te{font-family:"Anek Telugu",sans-serif}
+.sub{font-size:15px;opacity:.92;margin:0}
+.hrow2{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.open{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border-radius:99px;padding:3px 12px;font-size:14px;margin-top:6px;width:max-content;max-width:100%}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--tur)}
+.dot.on{background:#7dff9b}
+.sp{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:15px;opacity:.95}
+.sp i{font-style:normal;display:inline-flex;gap:3px}
+.sp i b{width:10px;height:10px;border-radius:50%;display:inline-block}
+.lv{grid-column:2;display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.lv button{font:600 13px Hind,sans-serif;min-height:32px;padding:3px 11px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--mute);cursor:pointer;white-space:nowrap}
+.lv button[aria-pressed=true]{border-color:currentColor}
+.lv button[data-l="0"][aria-pressed=true]{color:#2f8a3e;background:color-mix(in srgb,#2f8a3e 12%,transparent)}
+.lv button[data-l="1"][aria-pressed=true]{color:#c86a00;background:color-mix(in srgb,#f2b705 18%,transparent)}
+.lv button[data-l="2"][aria-pressed=true]{color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent)}
+.ol small{display:block;color:var(--mute);font-size:13px}
+.fig{position:relative;height:clamp(120px,26vw,340px);margin-top:12px}
+.fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 55%;display:block}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.bar .wrap{padding-block:10px;display:grid;gap:8px}
+.row{display:flex;gap:8px;align-items:center}
+.search{flex:1;font:16px Hind,sans-serif;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--chip);color:var(--ink)}
+.search:focus{outline:2px solid var(--red);border-color:transparent}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;flex:none}
+.seg button{font:600 14px Hind,sans-serif;border:0;background:none;color:var(--ink);padding:10px 10px;min-height:44px;cursor:pointer;display:flex;align-items:center;gap:6px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;font-family:"Anek Telugu",Hind,sans-serif;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:99px;padding:7px 14px;font-size:15px;font-weight:500;white-space:nowrap}
+.chips a.cur{background:var(--red);color:#fff}
+.mk{width:14px;height:14px;border:1.6px solid currentColor;display:inline-grid;place-items:center;flex:none;border-radius:2px}
+.mk::after{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.mk.v{color:var(--leaf)}.mk.n{color:#b3261e}
+.mk.n::after{border-radius:0;width:0;height:0;background:none;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:7px solid currentColor}
+main{padding-bottom:110px}
+section{padding-top:26px;scroll-margin-top:150px}
+h2{font:800 30px/1.1 "Anek Telugu",sans-serif;letter-spacing:-.01em;margin:0 0 2px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+h2 small{font:600 17px "Anek Telugu",sans-serif;color:var(--mute)}
+.note{color:var(--mute);margin:0 0 10px;font-size:15px}
+.list{display:grid;grid-template-columns:minmax(0,1fr);gap:0 36px}
+@media(min-width:760px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.it{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;border-bottom:1px dashed var(--line);align-items:center;scroll-margin-top:150px}
+.it .mk{align-self:start;margin-top:5px}
+.it .tx{display:grid;gap:1px}
+.nm{font-family:"Anek Telugu",Hind,sans-serif;font-weight:600;font-size:17px;line-height:1.3}
+.ds{color:var(--mute);font-size:14px;line-height:1.35}
+.pr{font:700 16px "Anek Telugu",sans-serif;white-space:nowrap}
+.pr small{font:500 13px Hind,sans-serif;color:var(--mute)}
+.tag{justify-self:start;font-size:12px;font-weight:600;padding:1px 8px;border-radius:6px;background:color-mix(in srgb,var(--tur) 28%,transparent);color:var(--ink);margin-top:2px}
+.add{display:flex;align-items:center;justify-content:center;min-width:96px;height:38px;border-radius:10px;border:1.5px solid var(--red);color:var(--red);font:700 15px Hind,sans-serif;background:var(--bg);overflow:hidden}
+.add button{border:0;background:none;color:inherit;font:inherit;height:100%;cursor:pointer;padding:0 12px}
+.add .one{flex:1}
+.add.p{background:var(--red);color:#fff}
+.add.p b{min-width:20px;text-align:center}
+.add .opt{display:block;font:500 10px Hind,sans-serif;opacity:.8;line-height:1}
+@media(max-width:520px){.bar .row{flex-wrap:wrap}.bar .search{flex-basis:100%}.seg{flex:1}.seg button{flex:1;justify-content:center}}
+.empty{padding:40px 0;text-align:center;color:var(--mute)}
+.info{background:var(--leaf);color:#fff;margin-top:36px}
+.info .wrap{padding-block:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px}
+.info h3{font:800 22px "Anek Telugu",sans-serif;margin:0 0 4px}
+.info p{margin:0;font-size:15.5px}
+.info a{color:#fff}
+.legal{font-size:13px;color:var(--mute);padding-block:18px}
+.tray{position:fixed;left:0;right:0;bottom:0;z-index:8;padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s}
+.tray.show{transform:none}
+.tray .t{flex:1;font-size:15px}
+.tray .t b{font:700 20px "Anek Telugu",sans-serif}
+.tray button{font:600 15px Hind,sans-serif;border:0;border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer}
+.tray .go{background:var(--tur);color:#1c1412}
+.tray .clr{background:transparent;color:var(--bg);border:1px solid color-mix(in srgb,var(--bg) 40%,transparent)}
+.sheet{position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.sheet>div{background:var(--bg);width:100%;max-width:560px;border-radius:18px 18px 0 0;padding:20px max(5vw,16px) calc(20px + env(safe-area-inset-bottom,0px));max-height:80vh;overflow:auto}
+.sheet h3{font:800 26px "Anek Telugu",sans-serif;margin:0}
+.ol{list-style:none;padding:0;margin:12px 0}
+.ol li{align-items:center}
+.ol .ln{flex:1}
+.ol .st{display:flex;align-items:center;border:1.5px solid var(--red);border-radius:10px;color:var(--red);height:34px}
+.ol .st button{border:0;background:none;color:inherit;font:700 18px Hind,sans-serif;width:32px;height:100%;cursor:pointer}
+.ol .st b{min-width:18px;text-align:center}
+.ol .am{min-width:56px;text-align:right;font-weight:600}
+.og{margin-top:14px}
+.og h4{margin:0 0 6px;font-size:15px;display:flex;gap:8px;align-items:baseline}
+.og h4 em{font-style:normal;font-size:12px;color:var(--red);font-weight:600}
+.og h4 em.ok{color:var(--leaf)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills button{font:600 15px Hind,sans-serif;min-height:42px;padding:6px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.pills button[aria-pressed=true]{border-color:var(--red);background:color-mix(in srgb,var(--red) 10%,transparent);color:var(--red)}
+.pills button small{display:block;font-size:12px;font-weight:500;color:var(--mute)}
+.ft{display:flex;gap:12px;align-items:center;margin-top:18px}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;height:48px}
+.qty button{border:0;background:none;font:700 22px Hind,sans-serif;width:44px;height:100%;cursor:pointer;color:var(--ink)}
+.qty b{min-width:22px;text-align:center}
+.addb{flex:1;height:48px;border:0;border-radius:12px;background:var(--red);color:#fff;font:700 16px Hind,sans-serif;cursor:pointer}
+.addb:disabled{background:color-mix(in srgb,var(--red) 35%,var(--bg));cursor:not-allowed}
+.hint{color:var(--red);font-size:13px;margin:8px 0 0;min-height:18px}
+.ol li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.tot{display:flex;justify-content:space-between;font:800 22px "Anek Telugu",sans-serif}
+@media(prefers-reduced-motion:reduce){.tray{transition:none}}
+</style>
+
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Guntur Restro</h1>
+    <p class="sub">Biryanis, tandoori, sea food and spicy starters · Boddavara, Vizag–Araku road</p>
+    <span class="open" id="open"><span class="dot"></span><span>Open 7 AM – 10 PM</span></span>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="row">
+      <input id="q" class="search" type="search" placeholder="Search biryani, tikka, prawn…" autocomplete="off">
+      <div class="seg" role="group" aria-label="Food type">
+        <button id="fa" aria-pressed="true">All</button>
+        <button id="fv" aria-pressed="false"><span class="mk v"></span>Veg</button>
+        <button id="fn" aria-pressed="false"><span class="mk n"></span><span class="nv">Non-veg</span></button>
+      </div>
+    </div>
+    <nav class="chips" id="chips"></nav>
+  </div>
+</div>
+
+<main class="wrap" id="menu"></main>
+
+<footer class="info">
+  <div class="wrap">
+    <div><h3>Timings</h3><p>7:00 AM – 10:00 PM</p></div>
+    <div><h3>Call us</h3><p><a href="tel:+919494919679">+91 94949 19679</a></p></div>
+    <div><h3>Find us</h3><p>Boddavara, Srungavarapukota mandal, on the Vizag–Araku road, Andhra Pradesh<br><a href="https://www.google.com/maps/place/Guntur+Restro/@18.1759455,83.1231367,16z/data=!4m7!3m6!1s0x3a3bc5e423ba02f7:0x1eb7d5bbbe4331ba!8m2!3d18.1759455!4d83.1270498!10e9!16s%2Fg%2F11ymt__3t0">Directions on Google Maps</a></p></div>
+    <div><h3>Heading up the ghats?</h3><p>Ask us to pack your order as a parcel for the road to Araku.</p></div>
+    <div><h3>Enjoyed your meal?</h3><p>A Google review helps other travellers find us.<br><a href="https://www.google.com/maps/place/Guntur+Restro/@18.1759455,83.1231367,16z/data=!4m7!3m6!1s0x3a3bc5e423ba02f7:0x1eb7d5bbbe4331ba!8m2!3d18.1759455!4d83.1270498!10e9!16s%2Fg%2F11ymt__3t0">Rate Guntur Restro</a></p></div>
+  </div>
+</footer>
+<div class="wrap legal">Prices in ₹ and subject to change. Taxes as applicable may be added to the final bill.</div>
+
+<div class="tray" id="tray">
+  <div class="t"><span id="tc">0 items</span><br><b id="tt">₹0</b></div>
+  <button class="clr" id="clr">Clear</button>
+  <button class="go" id="show">Show to waiter</button>
+</div>
+<div class="sheet" id="sheet" hidden><div>
+  <h3>My order</h3>
+  <p class="note">Show this list to your waiter when they come to take your order.</p>
+  <ul class="ol" id="ol"></ul>
+  <div class="tot"><span>Total</span><span id="ot">₹0</span></div>
+  <p class="note" style="margin-top:12px">Taxes as applicable may be added to the final bill.</p>
+  <div class="row" style="margin-top:8px"><button class="search" id="close" style="flex:1;cursor:pointer;font-weight:600">Back to menu</button></div>
+</div></div>
+<div class="sheet" id="opt" hidden><div role="dialog" aria-modal="true" aria-labelledby="oname">
+  <h3 id="oname"></h3><p class="note" id="osub" style="margin:2px 0 0"></p>
+  <div id="ogroups"></div>
+  <p class="hint" id="ohint"></p>
+  <div class="ft"><div class="qty"><button id="om" aria-label="Less">−</button><b id="oq">1</b><button id="op" aria-label="More">+</button></div><button class="addb" id="oadd">Add</button></div>
+</div></div>
+
+<script>
+{
+const V=1,N=0;
+const MENU=[{"id":"soups","t":"Soups","te":"సూప్స్","note":"","items":[["Veg Sweet Corn Soup","","",100,1,0,""],["Plain Sweet Corn Soup","","",100,1,0,""],["Veg Hot & Sour Soup","","",100,1,1,""],["Tomato Soup","","",100,1,0,""],["Veg Manchurian Soup","","",100,1,1,""],["Veg Lemon Coriander Soup","","",100,1,0,""],["Veg Schezwan Soup","","",100,1,2,""],["Veg Clear Soup","","",100,1,0,""],["Mushroom Cream Soup","","",100,1,0,""],["Garlic Pepper Soup","","",100,1,2,""],["Chicken Cream Soup","","",120,0,0,""],["Chicken Hot & Sour Soup","","",120,0,1,""],["Chicken Manchow Soup","","",120,0,1,""],["Chicken Schezwan Soup","","",120,0,2,""],["Chicken Garlic Pepper Soup","","",120,0,2,""],["Chicken Clear Soup","","",120,0,0,""],["Chicken Sweet Corn Soup","","",120,0,0,""],["Chicken Lemon Coriander Soup","","",120,0,0,""],["Mutton Bone Soup","","",160,0,0,""],["Mutton Clear Soup","","",160,0,0,""],["Mutton Pepper Soup","","",160,0,2,""],["Mutton Manchow Soup","","",160,0,1,""]]},{"id":"vstart","t":"Veg Starters","te":"వెజ్ స్టార్టర్స్","note":"","items":[["Gobi Chilli","","Dry / Wet",160,1,3,""],["Gobi Manchurian","","Dry / Wet",160,1,1,""],["Mushroom 65","","",170,1,1,""],["Mushroom Chilli","","",180,1,3,""],["Mushroom Manchurian","","",200,1,1,""],["Mushroom Schezwan","","",200,1,2,""],["Crispy Baby Corn","","",200,1,1,""],["Baby Corn 65","","",170,1,1,""],["Baby Corn Chilli","","",180,1,3,""],["Baby Corn Manchurian","","",200,1,1,""],["Baby Corn Schezwan","","",200,1,2,""],["Veg Manchurian","","",120,1,1,""],["Paneer 65","","",180,1,1,""],["Paneer Manchurian","","Dry / Wet",200,1,1,""],["Paneer Majestic Dry","","",220,1,2,""],["Paneer Chilli","","Dry / Wet",180,1,3,""],["Paneer Schezwan","","Dry / Wet",200,1,2,""],["Kung Pao Mushroom","","",250,1,2,""]]},{"id":"nvstart","t":"Non-veg Starters","te":"నాన్-వెజ్ స్టార్టర్స్","note":"","items":[["Chicken 65","","",180,0,1,""],["Chilli Chicken","","Dry / Wet",180,0,3,""],["Chicken Manchurian","","Dry / Wet",180,0,1,""],["Chicken Schezwan","","Dry / Wet",180,0,2,""],["Dragon Chicken","","",200,0,3,""],["Slice Chicken","","",250,0,0,""],["Devil Chicken","","",250,0,3,""],["Domestic Chicken","","",250,0,1,""],["Majestic Chicken","","",250,0,2,""],["Garlic Chicken","","",250,0,1,""],["Lemon Chicken","","",250,0,1,""],["Chicken Lollipop","","5 pcs",250,0,1,""],["Chicken Drumstick","","",280,0,1,""],["Pepper Chicken","","",200,0,2,""],["Crispy Chicken","","",200,0,1,""],["Chicken 555","","",200,0,2,""],["Boiled Egg","","2 pcs",40,0,0,""],["Egg Omelet","","",80,0,0,""],["Egg Bhurji","","",120,0,0,""],["Chilli Egg","","",150,0,3,""],["Rajadhani Chicken","","",320,0,2,""]]},{"id":"tandoor","t":"Tandoori & Kebabs","te":"తందూరి","note":"From the clay oven.","items":[["Paneer Tikka","","",280,1,1,""],["Chicken Tikka","","",280,0,1,""],["Chicken Seekh Kabab","","",290,0,1,""],["Hariyali Chicken Tikka","","",290,0,1,""],["Malai Tikka","","",320,0,1,""],["Kalmi","","Half",250,0,0,""],["Kalmi","","Full",400,0,0,""],["Tandoori Chicken","","Half",300,0,1,""],["Tandoori Chicken","","Full",550,0,1,""],["Pineapple Tikka","","",200,1,1,""]]},{"id":"sea","t":"Sea Foods","te":"సీ ఫుడ్స్","note":"","items":[["Fish Fry","","4 pcs",220,0,1,""],["Apollo Fish","","",250,0,0,""],["Fish 65","","",220,0,1,""],["Fish Manchurian","","Dry / Wet",240,0,1,""],["Ginger Fish","","",240,0,1,""],["Ginger Prawn","","Dry / Wet",240,0,1,""],["Chilli Fish","","",240,0,3,""],["Prawn 65","","",220,0,1,""],["Prawn Fry","","",220,0,1,""],["Chilli Prawn","","Dry / Wet",240,0,3,""],["Loose Prawn","","",250,0,1,""],["Nethallu 65","","Crispy anchovies",200,0,1,""]]},{"id":"biryani","t":"Biryanis","te":"బిర్యానీలు","note":"","items":[["Plain Biryani","","",120,1,1,""],["Chitti Mutyalu Biryani (Plain)","","",100,1,1,""],["Chitti Mutyalu Biryani (Chicken)","","",170,0,1,""],["Chitti Mutyalu Biryani (Prawn)","","",220,0,1,""],["Chitti Mutyalu Biryani (Fish)","","Boneless",220,0,1,""],["Egg Biryani","","",160,0,1,""],["Chicken Dum Biryani","","",200,0,1,""],["Chicken Fry Biryani","","",200,0,1,""],["Chicken Special Biryani","","",240,0,1,""],["Tikka Biryani","","",280,0,1,""],["Kalmi Biryani","","",280,0,1,""],["Mughlai Biryani","","",260,0,1,""],["Chicken Lollypop Biryani","","3 pcs",250,0,1,""],["Tandoori Biryani","","",300,0,1,""],["Fish Biryani","","",250,0,1,""],["Prawn Biryani","","",250,0,1,""],["Mutton Biryani","","",380,0,1,""],["Chicken Joint Biryani","","",230,0,1,""],["Chicken Double Joint Biryani","","",330,0,1,""],["Rambo Joint Biryani","","1 fried joint",240,0,3,""],["Rambo Double Joint Biryani","","2 fried joints",340,0,3,""],["Chicken Family Pack Biryani","","2 joints, 2 dum pieces, 2 eggs",500,0,1,"Family pack"],["Ulavacharu Biryani","","Dum & fried",220,0,2,""]]},{"id":"rice","t":"Rice & Thalis","te":"రైస్ & థాలీ","note":"","items":[["Plain Rice","","",60,1,0,""],["Curd Rice","","",80,1,0,""],["Tomato Rice","","",100,1,0,""],["Lemon Rice","","",100,1,0,""],["Veg Thali","","",120,1,0,""],["Veg Fried Rice","","",140,1,0,""],["Veg Schezwan Fried Rice","","",160,1,2,""],["Veg Fried Rice Special","","",240,1,0,""],["Egg Fried Rice","","",180,0,0,""],["Egg Schezwan Fried Rice","","",200,0,2,""],["Mushroom Fried Rice","","",200,1,0,""],["Paneer Fried Rice","","",200,1,0,""],["Chicken Fried Rice","","",200,0,0,""],["Chicken Schezwan Fried Rice","","",220,0,2,""],["Chicken Fried Rice Special","","",240,0,0,""],["Prawn Fried Rice","","",260,0,0,""],["Mixed Veg Fried Rice","","",240,1,0,""],["Mixed Non Veg Fried Rice","","",300,0,0,""],["Jeera Rice","","",150,1,0,""],["Egg Thali","","2 eggs",180,0,0,""],["Chicken Thali","","",200,0,0,""],["Fish Thali","","",200,0,0,""],["Prawn Thali","","",280,0,0,""],["Mutton Thali","","",340,0,0,""]]},{"id":"vcurry","t":"Veg Curries","te":"వెజ్ కూరలు","note":"Best with pulka, roti or naan.","items":[["Dal Fry","","",80,1,1,""],["Dal Tadka","","",80,1,0,""],["Aloo Jeera","","",150,1,0,""],["Aloo Tomato","","",140,1,0,""],["Mixed Veg Curry","","",130,1,1,""],["Mutter Paneer","","",190,1,0,""],["Cashew Tomato","","",180,1,0,""],["Cashew Paneer","","",190,1,0,""],["Cashew Babycorn","","",180,1,0,""],["Kadai Masala","","",190,1,1,""],["Paneer Butter Masala","","",180,1,1,""],["Paneer Chandni","","",220,1,0,""],["Mushroom Masala","","",160,1,1,""],["Cashew Mushroom","","",170,1,0,""],["Jeera Dal","","",160,1,0,""],["Aloo Curry","","",160,1,1,""],["Tomato Curry","","",160,1,1,""],["Kadai Paneer","","",180,1,1,""],["Baby Corn Curry","","",180,1,1,""],["Veg Maharani","","",200,1,0,""]]},{"id":"nvcurry","t":"Non-veg Curries","te":"నాన్-వెజ్ కూరలు","note":"","items":[["Egg Curry","","1 pc",40,0,1,""],["Egg Curry","","3 pcs",100,0,1,""],["Chicken Curry","","Bone",180,0,1,""],["Chicken Fry","","Bone",190,0,1,""],["Chicken Curry","","Boneless",200,0,1,""],["Chicken Fry","","Boneless",220,0,1,""],["Chicken Curry Half","","Bone",110,0,1,""],["Chicken Fry Half","","Bone",120,0,1,""],["Kadai Chicken","","",210,0,1,""],["Gongura Chicken","","",210,0,3,""],["Cashew Chicken","","",220,0,0,""],["Butter Chicken","","",220,0,0,""],["Chicken Mughlai","","",280,0,1,""],["Chicken Masala","","Boneless",260,0,1,""],["Prawn Curry","","",210,0,1,""],["Fish Curry","","Tank, 4 pcs",200,0,1,""],["Mutton Masala","","",350,0,1,""],["Mutton Curry","","",330,0,1,""],["Chilli Mutton","","",350,0,3,""],["Royal Chicken","","",260,0,1,""],["Chicken Patiala","","",260,0,1,""]]},{"id":"breads","t":"Pulka & Rotis","te":"పుల్కా & రోటీ","note":"","items":[["Pulka","","",20,1,0,""],["Butter Pulka","","",30,1,0,""],["Tandoori Roti","","",30,1,1,""],["Butter Roti","","",30,1,0,""],["Plain Naan","","",25,1,0,""],["Butter Naan","","",30,1,0,""],["Garlic Roti","","",70,1,1,""],["Garlic Naan","","",70,1,1,""]]},{"id":"drinks","t":"Beverages","te":"పానీయాలు","note":"","items":[["Water Bottle","","",20,1,0,""],["Cool Drink","","",30,1,0,""],["Butter Milk","","",40,1,0,""],["Goli Soda","","",30,1,0,""]]}];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const LV=["Mild","Spicy","Guntur hot"];
+const NOSP=/^(Plain Rice|Curd Rice|Tomato Rice|Lemon Rice|Jeera Rice|Boiled Egg|Pineapple Tikka|Plain Biryani|Chitti Mutyalu Biryani \(Plain\))$/;
+const SPC=new Set(["vstart","nvstart","tandoor","sea","biryani","rice","vcurry","nvcurry"]);
+// build dishes; merge size variants (Half/Full, bone/boneless, pieces) into one dish
+const REN={"Chicken Curry Half|Bone":["Chicken Curry","Half, bone"],"Chicken Curry|Bone":["Chicken Curry","Full, bone"],"Chicken Fry Half|Bone":["Chicken Fry","Half, bone"],"Chicken Fry|Bone":["Chicken Fry","Full, bone"]};
+const MERGE=new Set(["Kalmi","Tandoori Chicken","Egg Curry","Chicken Curry","Chicken Fry"]);
+const D={};let n=0;
+MENU.forEach(c=>{const out=[];c.items.forEach(x=>{let [nm,,d,p,v,,tag]=x;const rn=REN[nm+"|"+d];if(rn)[nm,d]=rn;
+  const sp=SPC.has(c.id)&&!NOSP.test(nm);const style=/Dry\s*[\/&]\s*Wet/i.test(d)?["Dry","Wet"]:null;const note=style?"":d;
+  if(MERGE.has(nm)){let g=out.find(o=>o.n==nm);if(!g){g={k:"d"+n++,n:nm,v,sp,style:null,tag,sizes:[],cat:c.id};out.push(g)}g.sizes.push({l:d,p});return}
+  out.push({k:"d"+n++,n:nm,d:note,p,v,sp,style,tag,cat:c.id})});
+ out.forEach(o=>{if(o.sizes){o.sizes.sort((a,b)=>a.p-b.p);o.p=o.sizes[0].p}D[o.k]=o});c.dishes=out});
+const needs=o=>!!(o.sizes||o.sp||o.style);
+// cart: lines keyed dish|size|spice|style
+let cart={};try{const j=JSON.parse(localStorage.getItem("gr-order")||"{}");for(const k in j){if(D[k.split("|")[0]]&&j[k]>0)cart[k]=j[k]}}catch(e){}
+const save=()=>{try{localStorage.setItem("gr-order",JSON.stringify(cart))}catch(e){}};
+const lineInfo=k=>{const [dk,si,li,st]=k.split("|");const o=D[dk];const sz=o.sizes&&o.sizes[+si];
+ return {o,price:sz?sz.p:o.p,label:[sz&&sz.l,li!==""?LV[+li]:"",st].filter(Boolean).join(" · "),name:o.n+(o.d?` (${o.d})`:"")}};
+const qtyOf=dk=>Object.entries(cart).filter(([k])=>k.split("|")[0]==dk).reduce((a,[,q])=>a+q,0);
+let type="a";
+$("chips").innerHTML=MENU.map(c=>`<a href="#${c.id}" data-c="${c.id}">${c.t}</a>`).join("");
+function item(o){const q=qtyOf(o.k);const opt=needs(o);
+ const price=o.sizes?`₹${o.sizes.map(s=>s.p).join(" / ")} <small>${o.sizes.map(s=>esc(s.l)).join(" / ")}</small>`:`₹${o.p}`;
+ return `<div class="it" id="i-${o.k}"><span class="mk ${o.v?"v":"n"}" title="${o.v?"Veg":"Non-veg"}"></span>
+ <div class="tx"><div class="nm">${esc(o.n)}</div>${o.d?`<div class="ds">${esc(o.d)}</div>`:""}${o.style?`<div class="ds">Dry or wet</div>`:""}<div class="pr">${price}</div>${o.tag?`<span class="tag">${esc(o.tag)}</span>`:""}</div>
+ <div class="add${q?" p":""}">${q?`<button data-m="${o.k}" aria-label="Remove one ${esc(o.n)}">−</button><b>${q}</b><button data-a="${o.k}" aria-label="Add another ${esc(o.n)}">+</button>`:`<button class="one" data-a="${o.k}" aria-label="Add ${esc(o.n)}">ADD${opt?`<span class="opt">choose options</span>`:""}</button>`}</div></div>`}
+function render(){const q=$("q").value.trim().toLowerCase();
+ $("menu").innerHTML=MENU.map(c=>{const its=c.dishes.filter(o=>(type=="a"||(type=="v")==!!o.v)&&(!q||(o.n+" "+(o.d||"")+" "+c.t).toLowerCase().includes(q)));
+  if(!its.length)return "";
+  return `<section id="${c.id}"><h2>${c.t}<small>${c.te}</small></h2>${c.note?`<p class="note">${c.note}</p>`:""}<div class="list">${its.map(item).join("")}</div></section>`}).join("")||`<p class="empty">No dishes match. Try “chicken” or “paneer”.</p>`}
+function tray(){let n=0,t=0;const rows=[];
+ Object.entries(cart).forEach(([k,q])=>{const L=lineInfo(k);n+=q;t+=q*L.price;
+  rows.push(`<li><span class="ln">${esc(L.name)}${L.label?`<small>${esc(L.label)}</small>`:""}</span><span class="st"><button data-lm="${k}" aria-label="One less">−</button><b>${q}</b><button data-lp="${k}" aria-label="One more">+</button></span><span class="am">₹${q*L.price}</span></li>`)});
+ $("tc").textContent=n+(n==1?" item":" items");$("tt").textContent="₹"+t;$("ot").textContent="₹"+t;$("ol").innerHTML=rows.join("")||`<li><span class="ln">Your list is empty.</span></li>`;$("tray").classList.toggle("show",n>0);save()}
+function change(k,d){cart[k]=(cart[k]||0)+d;if(cart[k]<=0)delete cart[k];render();tray()}
+// option sheet
+let cur=null,pick={},oq=1;
+function openOpt(o){cur=o;pick={size:o.sizes&&o.sizes.length==1?0:null,spice:null,style:null};oq=1;
+ $("oname").textContent=o.n;$("osub").textContent=o.d||"";drawOpt();$("opt").hidden=false;$("oadd").focus()}
+function grp(id,title,opts,val){return `<div class="og"><h4>${title}<em class="${val!=null?"ok":""}">${val!=null?"Selected":"Required"}</em></h4><div class="pills">${opts.map((t,i)=>`<button data-g="${id}" data-i="${i}" aria-pressed="${val===i}">${t}</button>`).join("")}</div></div>`}
+function drawOpt(){const o=cur;let h="";
+ if(o.sizes)h+=grp("size","Portion",o.sizes.map(s=>`${esc(s.l)}<small>₹${s.p}</small>`),pick.size);
+ if(o.sp)h+=grp("spice","Spice level",LV,pick.spice);
+ if(o.style)h+=grp("style","Dry or wet",o.style,pick.style);
+ $("ogroups").innerHTML=h;$("oq").textContent=oq;
+ const miss=[o.sizes&&pick.size==null?"portion":"",o.sp&&pick.spice==null?"spice level":"",o.style&&pick.style==null?"dry or wet":""].filter(Boolean);
+ const price=o.sizes?(pick.size!=null?o.sizes[pick.size].p:null):o.p;
+ $("oadd").disabled=miss.length>0;$("oadd").textContent=miss.length?"Add":`Add ${oq} · ₹${price*oq}`;
+ $("ohint").textContent=miss.length?"Please choose "+miss.join(", ")+".":""}
+$("ogroups").addEventListener("click",e=>{const b=e.target.closest("button[data-g]");if(!b)return;pick[b.dataset.g]=+b.dataset.i;drawOpt()});
+$("om").onclick=()=>{if(oq>1){oq--;drawOpt()}};$("op").onclick=()=>{oq++;drawOpt()};
+$("oadd").onclick=()=>{const o=cur;const k=[o.k,pick.size??"",pick.spice??"",o.style&&pick.style!=null?o.style[pick.style]:""].join("|");$("opt").hidden=true;change(k,oq)};
+$("opt").addEventListener("click",e=>{if(e.target.id=="opt")$("opt").hidden=true});
+document.addEventListener("keydown",e=>{if(e.key=="Escape"){$("opt").hidden=true;$("sheet").hidden=true}});
+$("menu").addEventListener("click",e=>{const a=e.target.closest("button[data-a]"),m=e.target.closest("button[data-m]");
+ if(a){const o=D[a.dataset.a];if(needs(o))openOpt(o);else change(o.k+"|||",1);return}
+ if(m){const ks=Object.keys(cart).filter(k=>k.split("|")[0]==m.dataset.m);if(ks.length==1)change(ks[0],-1);else $("sheet").hidden=false}});
+$("ol").addEventListener("click",e=>{const p=e.target.closest("button[data-lp]"),m=e.target.closest("button[data-lm]");if(p)change(p.dataset.lp,1);if(m)change(m.dataset.lm,-1)});
+$("q").addEventListener("input",render);
+[["fa","a"],["fv","v"],["fn","n"]].forEach(([id,t])=>$(id).addEventListener("click",()=>{type=t;["fa","fv","fn"].forEach(i=>$(i).setAttribute("aria-pressed",i==id));render()}));
+$("clr").onclick=()=>{cart={};render();tray()};
+$("show").onclick=()=>{$("sheet").hidden=false};$("close").onclick=()=>{$("sheet").hidden=true};
+$("sheet").addEventListener("click",e=>{if(e.target.id=="sheet")$("sheet").hidden=true});
+// current-category chip
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){document.querySelectorAll(".chips a").forEach(a=>{const on=a.dataset.c==en.target.id;a.classList.toggle("cur",on);if(on)a.scrollIntoView({block:"nearest",inline:"center"})})}})},{rootMargin:"-130px 0px -65% 0px"});
+const mo=new MutationObserver(()=>{io.disconnect();document.querySelectorAll("main section").forEach(s=>io.observe(s))});mo.observe($("menu"),{childList:true});
+// open now (India time)
+try{const d=new Date(Date.now()+(330+new Date().getTimezoneOffset())*60000);const h=d.getHours()+d.getMinutes()/60;const on=h>=7&&h<22;
+ $("open").innerHTML=`<span class="dot ${on?"on":""}"></span><span>${on?"Open now · till 10 PM":"Closed now · opens 7 AM"}</span>`}catch(e){}
+render();tray();
+}
+</script>
+
+</body>
+</html>
